@@ -1,6 +1,6 @@
 # Smart Medical Resource Availability Prediction System
 
-###An AI/ML-based system that predicts medicine and medical equipment shortages and identifies medicine expiry risks to support better hospital resource management.
+### An AI/ML-based system that predicts medicine and medical equipment shortages and identifies medicine expiry risks to support better hospital resource management.
 
 ## Domain
 Healthcare – Artificial Intelligence and Machine Learning
