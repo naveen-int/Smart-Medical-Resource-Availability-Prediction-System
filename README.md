@@ -25,7 +25,5 @@ Healthcare – Artificial Intelligence and Machine Learning
 - Medicine_Batch_Stock.csv
 - Medical_Equipment.csv
 
-*Note: The datasets used in this prototype are synthetic and created for project development and testing.*
-
 ## Expected Outcome
 To help hospitals identify potential shortages, reduce medicine wastage, and improve medical resource availability.
